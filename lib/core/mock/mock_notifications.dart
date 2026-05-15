@@ -1,0 +1,38 @@
+const List<Map<String, dynamic>> mockNotificationData = [
+  {
+    'id': 'note_1',
+    'title': 'Your order is almost there',
+    'body': 'CityFresh Mart rider is 11 mins away with your groceries.',
+    'timeLabel': 'Now',
+    'type': 'order',
+    'isRead': false,
+    'visualKey': 'flash_sale',
+  },
+  {
+    'id': 'note_2',
+    'title': 'Flash sale unlocked nearby',
+    'body': 'Fresh baskets and dairy picks now up to 30% off in Indiranagar.',
+    'timeLabel': '12 mins ago',
+    'type': 'offer',
+    'isRead': false,
+    'visualKey': 'green_week',
+  },
+  {
+    'id': 'note_3',
+    'title': 'Restock alert',
+    'body': 'Artisan Sourdough Loaf is freshly back in stock at Artisan Corner.',
+    'timeLabel': '1 hr ago',
+    'type': 'restock',
+    'isRead': true,
+    'visualKey': 'bakery_box',
+  },
+  {
+    'id': 'note_4',
+    'title': 'Tonight near you',
+    'body': '17 vendors are live within 3 km and delivering under 20 mins.',
+    'timeLabel': '3 hrs ago',
+    'type': 'discovery',
+    'isRead': true,
+    'visualKey': 'daily_basket',
+  },
+];
